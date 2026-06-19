@@ -1,0 +1,36 @@
+# StyleAI — AI Costume Generator + Hairstyle Recommender
+# =========================================================
+# Core
+streamlit>=1.35.0
+Pillow>=10.0.0
+requests>=2.31.0
+
+# Replicate (image generation)
+replicate>=0.25.0
+
+# Computer Vision (face / body detection + splitting)
+opencv-python-headless>=4.9.0
+mediapipe>=0.10.0
+ultralytics>=8.2.0        # YOLOv8 (image splitter)
+
+# VLM / LLM (via Ollama — models run locally)
+# No pip install needed for Ollama itself — install via:
+#   curl -fsSL https://ollama.com/install.sh | sh
+#   ollama pull llava:7b
+#   ollama pull gemma3
+
+# Knowledge Graph + RGCN
+torch>=2.1.0
+networkx>=3.2.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# FastAPI backend (optional — only if running the REST API)
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+
+# DB / session store
+# redis         # optional — app falls back to in-memory if not installed
+
+# Misc
+python-dotenv>=1.0.0
